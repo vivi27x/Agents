@@ -1,0 +1,15 @@
+Generate {num_questions} multiple-choice questions (MCQs) from the passage below.
+Return STRICT JSON only with this schema:
+{
+  "items": [
+    {"question": str, "options": [str, str, str, str], "correct_index": int, "explanation": str}
+  ],
+  "format": "mcq_json"
+}
+Constraints:
+- Options must be plausible; only one correct.
+- Explanations must cite facts from the passage.
+- Do not include any text outside the JSON.
+
+Passage:
+{passage}

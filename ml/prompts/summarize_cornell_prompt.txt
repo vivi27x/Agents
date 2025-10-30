@@ -1,0 +1,14 @@
+Convert the content below into Cornell Notes. Return STRICT JSON only:
+{
+  "cues": [str, ...],
+  "notes": [str, ...],
+  "summary": str
+}
+Rules:
+- 5–10 concise cues capturing key ideas.
+- Notes are bullet-like, parallel in style, no fluff.
+- Summary is 2–3 sentences max.
+- No extra text outside the JSON.
+
+Content:
+{content}

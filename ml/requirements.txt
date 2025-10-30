@@ -1,0 +1,28 @@
+# Core DL
+torch>=2.2.0
+# If you need CUDA-specific builds, install torch from https://pytorch.org/get-started/locally/ to match your CUDA.
+
+# HF + PEFT stack
+transformers>=4.41.0
+accelerate>=0.30.0
+datasets>=2.19.0
+peft>=0.10.0
+safetensors>=0.4.2
+huggingface_hub>=0.23.0
+
+# Optional 4-bit quantization (Linux only typically)
+bitsandbytes>=0.43.0; platform_system == "Linux"
+
+# Tokenizers / text utils
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+
+# Eval extras (used by training; harmless at inference)
+evaluate>=0.4.1
+rouge-score>=0.1.2
+bert-score>=0.3.13
+
+# General
+numpy>=1.24.0
+scipy>=1.11.0
+tqdm>=4.66.0
